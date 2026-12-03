@@ -1,40 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# WatchLog
 
-## Getting Started
+A TV show and anime tracker built for CPAN144 using Next.js and React.
 
-First, run the development server:
+## Phase 1 Features
+- Next.js project with Pages Router and CSS Modules
+- Pages: Home (`/`), My Watchlist (`/watchlist`), About (`/about`)
+- Reusable components: Navbar, Footer, Layout, ShowCard
+- Watchlist state lifted into `pages/_app.js` and passed down via props
+- Interactive element on every page (title filter, status filters/dropdowns, FAQ accordion)
+- Responsive layout for desktop and mobile
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Run Locally
+    npm install
+    npm run dev
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+## Folder Structure
+- `components/` reusable UI components
+- `pages/` routes
+- `data/` sample data (placeholder until API integration)
+- `public/assets/` images and icons
+- `styles/` global and shared CSS
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
-
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
-
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+## Planned
+Show search via the TVMaze API, show detail pages, episode tracking, ratings, localStorage persistence, and deployment.
